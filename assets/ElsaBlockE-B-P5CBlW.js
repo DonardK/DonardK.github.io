@@ -1,0 +1,1 @@
+import{j as o}from"./vendor-react-1LS5tbpd.js";import{R as t}from"./ResidenceApartmentPage-BYXBnHxz.js";import{d as e}from"./elsaApartmentPdfs-D_Lk_sKj.js";import"./index-DXexh1uh.js";import"./vendor-motion-sPh3wih7.js";const i=()=>o.jsx(t,{residence:"elsa",block:"E",comingSoon:!0,apartments:e});export{i as ElsaBlockE};

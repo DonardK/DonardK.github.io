@@ -1,1 +1,0 @@
-import{j as t}from"./vendor-react-1LS5tbpd.js";import{R as r}from"./ResidenceApartmentPage-E44LqGbi.js";import{i as a}from"./index-ladn-aEo.js";import"./vendor-motion-sPh3wih7.js";const e=a("tara"),i=()=>t.jsx(r,{residence:"tara",apartments:e});export{i as TaraApartments};
