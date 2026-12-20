@@ -1,0 +1,1 @@
+import{j as t}from"./vendor-react-1LS5tbpd.js";import{R as i}from"./ResidenceApartmentPage-xbVPi9Uq.js";import{h as o}from"./index-pDH3w9Pz.js";import"./vendor-motion-R8bvI8or.js";const e=o("tiani","Blloku B"),n=()=>t.jsx(i,{residence:"tiani",block:"B",apartments:e});export{n as TianiBlockB};
