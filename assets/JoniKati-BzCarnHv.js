@@ -1,1 +1,0 @@
-import{j as e}from"./vendor-react-1LS5tbpd.js";import{R as r}from"./ResidenceApartmentPage-xbVPi9Uq.js";import{i}from"./index-pDH3w9Pz.js";import"./vendor-motion-R8bvI8or.js";const p=({floor:t})=>!Number.isInteger(t)||t<1||t>6?null:e.jsx(r,{residence:"joni",floor:t,apartments:i(t)});export{p as JoniKati};
